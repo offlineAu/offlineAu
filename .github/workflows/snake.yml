@@ -1,12 +1,8 @@
 name: Update contribution snake
 
+# Manual only until the account billing lock is cleared; nothing in the README uses this output.
 on:
-  schedule:
-    - cron: '0 3 * * *'
   workflow_dispatch:
-  push:
-    paths:
-      - .github/workflows/snake.yml
 
 permissions:
   contents: write

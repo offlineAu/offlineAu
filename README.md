@@ -1,7 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-profile/masthead-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="github-profile/masthead-light1.png">
-  <img src="github-profile/masthead-light1.png" alt="Airl Joriz Janoplo — Junior AI Engineer. ASCII portrait and editorial introduction." width="1200">
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/masthead-scan-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/masthead-scan-light.svg">
+  <img src="github-profile/masthead-scan-light.svg" alt="Airl Joriz Janoplo — Junior AI Engineer. ASCII portrait and editorial introduction." width="1200">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/boot-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/boot-light.svg">
+  <img src="github-profile/boot-light.svg" alt="Boot sequence: frontend and mobile, backend and APIs, AI and NLP online" width="1200">
 </picture>
 
 **Junior AI Engineer** based in Bukidnon, Philippines. I build practical web applications, from school management modules to student well-being platforms.
@@ -10,8 +16,12 @@
 
 
 <a id="about"></a>
-![About](github-profile/section-about-light.png#gh-light-mode-only)
-![About](github-profile/section-about-dark.png#gh-dark-mode-only)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/section-about-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/section-about-light.png">
+  <img src="github-profile/section-about-light.png" alt="About" width="1200">
+</picture>
 
 I’m Au. My work spans **frontend interfaces, backend services, database integrations, and RESTful APIs**. I use JavaScript, TypeScript, PHP, and Python, with experience in React, Laravel, and FastAPI.
 
@@ -21,8 +31,12 @@ I’ve worked on Human Resource, Payroll, Finance, Student, Principal and Regist
 
 
 <a id="selected-work"></a>
-![Selected work](github-profile/section-selected-work-light.png#gh-light-mode-only)
-![Selected work](github-profile/section-selected-work-dark.png#gh-dark-mode-only)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/section-selected-work-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/section-selected-work-light.png">
+  <img src="github-profile/section-selected-work-light.png" alt="Selected work" width="1200">
+</picture>
 
 <table>
   <tr>
@@ -34,6 +48,12 @@ I’ve worked on Human Resource, Payroll, Finance, Student, Principal and Regist
     <td width="50%" valign="top"><sub>04 &nbsp; / &nbsp; AUTOMATION &nbsp; / &nbsp; CHED REGION X</sub><h3><a href="https://github.com/offlineAu/IssuanceSubsystem">Issuance Subsystem ↗</a></h3><p>An internal administration subsystem for issuance, processing, and reporting workflows.</p><p><sub>Google Apps Script / BigQuery / JavaScript</sub></p></td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/sentisphere-flow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/sentisphere-flow-light.svg">
+  <img src="github-profile/sentisphere-flow-light.svg" alt="Sentisphere data flow between the student app, counselor dashboard, FastAPI, sentiment models and MySQL" width="1200">
+</picture>
 
 <details>
 <summary><strong>Inside Sentisphere: how the pieces fit together</strong></summary>
@@ -57,8 +77,12 @@ The web application uses **Laravel and React**, with a **FastAPI** service for t
 
 
 <a id="toolkit"></a>
-![Toolkit](github-profile/section-toolkit-light.png#gh-light-mode-only)
-![Toolkit](github-profile/section-toolkit-dark.png#gh-dark-mode-only)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/section-toolkit-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/section-toolkit-light.png">
+  <img src="github-profile/section-toolkit-light.png" alt="Toolkit" width="1200">
+</picture>
 
 
 
@@ -75,19 +99,20 @@ The web application uses **Laravel and React**, with a **FastAPI** service for t
 
 
 <a id="github-activity"></a>
-![GitHub activity](github-profile/section-github-activity-light.png#gh-light-mode-only)
-![GitHub activity](github-profile/section-github-activity-dark.png#gh-dark-mode-only)
 
-**Contribution calendar** · The past year
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/section-github-activity-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="github-profile/section-github-activity-light.png">
+  <img src="github-profile/section-github-activity-light.png" alt="GitHub activity" width="1200">
+</picture>
 
-<a href="https://github.com/offlineAu#contribution-activity">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:halloween/offlineAu">
-    <img src="https://ghchart.xqsit94.in/light:halloween/offlineAu" alt="Contribution calendar for offlineAu over the past year" width="820">
-  </picture>
-</a>
+**Contribution activity** · Recent weeks
 
-<sub>Select the calendar to explore the contribution history on GitHub.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=offlineAu&amp;bg_color=161412&amp;color=ede8df&amp;line=c8a96e&amp;point=ede8df&amp;area=true&amp;area_color=c8a96e&amp;hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=offlineAu&amp;bg_color=f6f3ec&amp;color=24211e&amp;line=967341&amp;point=24211e&amp;area=true&amp;area_color=967341&amp;hide_border=true">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=offlineAu&amp;bg_color=f6f3ec&amp;color=24211e&amp;line=967341&amp;point=24211e&amp;area=true&amp;area_color=967341&amp;hide_border=true" alt="Line graph of recent GitHub contributions by offlineAu" width="1200">
+</picture>
 
 **Contribution streak**
 
