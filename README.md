@@ -1,7 +1,7 @@
 <p
 ><picture
-><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/offlineAu/offlineAu/46ada8b2a5513a640852be7b1cc7fe6450fc067f/github-profile/soft/hero-dark.svg"
-><img src="https://raw.githubusercontent.com/offlineAu/offlineAu/46ada8b2a5513a640852be7b1cc7fe6450fc067f/github-profile/soft/hero-light.svg" alt="Airl Joriz Janoplo, Junior AI Engineer in Bukidnon, Philippines. Practical software, thoughtfully built." width="100%" align="top"
+><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/offlineAu/offlineAu/907d39e59da81439734096b6670a0bccc807d66a/github-profile/soft/hero-dark.svg"
+><img src="https://raw.githubusercontent.com/offlineAu/offlineAu/907d39e59da81439734096b6670a0bccc807d66a/github-profile/soft/hero-light.svg" alt="Airl Joriz Janoplo, Junior AI Engineer in Bukidnon, Philippines. Practical software, thoughtfully built." width="100%" align="top"
 ></picture
 ><picture
 ><source media="(prefers-color-scheme: dark)" srcset="github-profile/soft/boot-dark.svg?v=flight-1"
