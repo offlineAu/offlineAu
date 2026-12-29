@@ -1,7 +1,7 @@
 <p
 ><picture
-><source media="(prefers-color-scheme: dark)" srcset="github-profile/soft/hero-dark.svg?v=flight-1"
-><img src="github-profile/soft/hero-light.svg?v=flight-1" alt="Airl Joriz Janoplo, Junior AI Engineer in Bukidnon, Philippines. Practical software, thoughtfully built." width="100%" align="top"
+><source media="(prefers-color-scheme: dark)" srcset="github-profile/soft/hero-dark.svg?v=orbit-2"
+><img src="github-profile/soft/hero-light.svg?v=orbit-2" alt="Airl Joriz Janoplo, Junior AI Engineer in Bukidnon, Philippines. Practical software, thoughtfully built." width="100%" align="top"
 ></picture
 ><picture
 ><source media="(prefers-color-scheme: dark)" srcset="github-profile/soft/boot-dark.svg?v=flight-1"
